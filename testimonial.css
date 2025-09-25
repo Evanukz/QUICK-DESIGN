@@ -1,0 +1,69 @@
+body{
+    background-color:aliceblue;
+    color:black;
+}
+.testimonial{
+    padding: 40px 0;
+}
+.container{
+    margin:0 auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    height: 400px;
+    font-size: 24px;
+}
+.section-title{
+    margin-top: 0;
+}
+.testimonial-grid{
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(3,1fr);
+}
+.ll{
+    width: 60px;
+    margin-right: 300px;
+    margin-top: 40px;
+}
+.bb{
+    width: 80px;
+    margin-top: 7px;
+}
+.container spam{
+    margin-top: 40px;
+}
+.section-title{
+    margin-top: 100px;
+}
+.logo{
+    width:90px;
+    height: 30px;
+}
+
+nav{
+    display: flex;
+    background-color:white ;
+    padding: 20px 0;
+    justify-content: space-around;
+}
+.nav-link {
+    display: flex;
+}
+.nav-link li{
+    list-style: none;
+}
+.nav-link a{
+    text-decoration: none;
+    color: black;
+    padding: 0 20px;
+}
+.btn{
+    padding: 10px 20px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}

@@ -1,0 +1,95 @@
+.logo{
+    width:90px;
+    height: 30px;
+}
+nav{
+    display: flex;
+    background-color:white ;
+    padding: 20px 0;
+    justify-content: space-around;
+}
+.nav-link {
+    display: flex;
+}
+.nav-link li{
+    list-style: none;
+}
+.nav-link a{
+    text-decoration: none;
+    color: black;
+    padding: 0 20px;
+}
+.nav-link a:hover{
+    color: blue;
+}
+.btn{
+    padding: 10px 20px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.image{
+    width: 500px;
+
+    
+}
+section.home{
+    background-color: aliceblue;
+    
+}
+.miracle{
+    display: flex;
+}
+ .atm h2{
+    font-size: 79px;
+    line-height: 75px;
+    margin-left: 20px;
+ }
+.atm h5{
+    padding-top: 100px;
+    margin-left: 20px;
+}
+.atm p{
+    margin-left: 20px;
+    
+}
+span{
+    color: blue;
+}
+
+.services{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding-top: 50px;
+}
+
+.row{
+    margin: 30px;
+    background-color: aliceblue;
+    margin-left: 20px;
+    margin-right: 20px;
+    border-radius: 5px;
+    line-height :40px;
+}
+.about{
+    display: flex;
+    text-align: center;
+}
+.about h3{
+    text-align: center;
+}
+.about p{
+    margin:100px;
+}
+.about h1{
+ margin:80px;
+}
+@media(width:800px){
+    .miracle{
+        display: flex;
+        flex-direction:column;
+    }
+
+}

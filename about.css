@@ -1,0 +1,47 @@
+body{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: aliceblue;
+}
+.aby{
+    width: 500px;
+    margin-right: 700px;
+}
+
+.about{
+    text-align: center;
+}
+.pop{
+    margin-left: 600px;
+    margin-top: -500px;
+}
+.logo{
+    width:90px;
+    height: 30px;
+}
+
+nav{
+    display: flex;
+    background-color:white ;
+    padding: 20px 0;
+    justify-content: space-around;
+}
+.nav-link {
+    display: flex;
+}
+.nav-link li{
+    list-style: none;
+}
+.nav-link a{
+    text-decoration: none;
+    color: black;
+    padding: 0 20px;
+}
+.btn{
+    padding: 10px 20px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
